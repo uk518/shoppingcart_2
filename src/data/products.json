@@ -1,0 +1,25 @@
+[
+  {
+    "id": 1,
+    "name": "Product A",
+    "price": 29.99,
+    "description": "This is a stylish and reliable product A. Perfect for everyday use.",
+    "images": [
+      "https://via.placeholder.com/300x200?text=Front+View",
+      "https://via.placeholder.com/300x200?text=Side+View",
+      "https://via.placeholder.com/300x200?text=Top+View"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Product B",
+    "price": 49.99,
+    "description": "High-performance Product B with sleek design.",
+    "images": [
+      "https://via.placeholder.com/300x200?text=Front",
+      "https://via.placeholder.com/300x200?text=Angle",
+      "https://via.placeholder.com/300x200?text=Back"
+    ]
+  }
+]
+
